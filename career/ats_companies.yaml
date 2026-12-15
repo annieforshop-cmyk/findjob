@@ -1,98 +1,83 @@
 # ============================================================
 #  ATS 直连清单 — 由 career/verify_boards.py 自动维护（每周 CI 刷新）。
 #  只包含最近一次验证真的抓到过岗位的公司；候选池在 ats_candidates.yaml。
-#  最近验证：2026-12-07。手动加公司请加到 gen_candidates.py 再跑验证。
+#  最近验证：2026-12-15。手动加公司请加到 gen_candidates.py 再跑验证。
 # ============================================================
 companies:
 - name: Salesforce
   kind: workday
   host: salesforce.wd12.myworkdayjobs.com
   site: External_Career_Site
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Busey Bank
   kind: workday
   host: busey.wd503.myworkdayjobs.com
   site: busey
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: The Mutual Group
   kind: workday
   host: themutualgroup.wd108.myworkdayjobs.com
   site: TMG
-  verified: '2026-12-07'
-- name: Prudential
+  verified: '2026-12-15'
+- name: RSM US
   kind: workday
-  host: pru.wd5.myworkdayjobs.com
-  site: Careers
+  host: rsm.wd1.myworkdayjobs.com
+  site: RSMCareers
   verified: '2026-11-09'
-- name: Truist
+- name: State Street
   kind: workday
-  host: truist.wd1.myworkdayjobs.com
-  site: Careers
+  host: statestreet.wd1.myworkdayjobs.com
+  site: Global
+  verified: '2026-11-09'
+- name: PayPal
+  kind: workday
+  host: paypal.wd1.myworkdayjobs.com
+  site: jobs
   verified: '2026-11-09'
 - name: Guidehouse
   kind: workday
   host: guidehouse.wd1.myworkdayjobs.com
   site: External
   verified: '2026-11-09'
-- name: FIS
-  kind: workday
-  host: fis.wd5.myworkdayjobs.com
-  site: SearchJobs
-  verified: '2026-11-09'
 - name: Travelers
   kind: workday
   host: travelers.wd5.myworkdayjobs.com
   site: External
-  verified: '2026-11-09'
-- name: Fiserv
-  kind: workday
-  host: fiserv.wd5.myworkdayjobs.com
-  site: EXT
-  verified: '2026-11-09'
-- name: Broadridge
-  kind: workday
-  host: broadridge.wd5.myworkdayjobs.com
-  site: Careers
-  verified: '2026-11-09'
-- name: Morningstar
-  kind: workday
-  host: morningstar.wd5.myworkdayjobs.com
-  site: Morningstar
-  verified: '2026-11-09'
-- name: Proofpoint
-  kind: workday
-  host: proofpoint.wd5.myworkdayjobs.com
-  site: ProofpointCareers
   verified: '2026-11-09'
 - name: The Hartford
   kind: workday
   host: thehartford.wd5.myworkdayjobs.com
   site: Careers_External
   verified: '2026-11-09'
-- name: Workday Inc
+- name: Truist
   kind: workday
-  host: workday.wd5.myworkdayjobs.com
-  site: Workday
+  host: truist.wd1.myworkdayjobs.com
+  site: Careers
   verified: '2026-11-09'
-- name: Booz Allen Hamilton
+- name: Fiserv
   kind: workday
-  host: bah.wd1.myworkdayjobs.com
-  site: BAH_Jobs
+  host: fiserv.wd5.myworkdayjobs.com
+  site: EXT
   verified: '2026-11-09'
-- name: Elevance Health
+- name: Mastercard
   kind: workday
-  host: elevancehealth.wd1.myworkdayjobs.com
-  site: ANT
+  host: mastercard.wd1.myworkdayjobs.com
+  site: CorporateCareers
   verified: '2026-11-09'
-- name: RSM US
+- name: Morningstar
   kind: workday
-  host: rsm.wd1.myworkdayjobs.com
-  site: RSMCareers
+  host: morningstar.wd5.myworkdayjobs.com
+  site: Morningstar
   verified: '2026-11-09'
-- name: TransUnion
+- name: Prudential
   kind: workday
-  host: transunion.wd5.myworkdayjobs.com
-  site: TransUnion
+  host: pru.wd5.myworkdayjobs.com
+  site: Careers
+  verified: '2026-11-09'
+- name: Broadridge
+  kind: workday
+  host: broadridge.wd5.myworkdayjobs.com
+  site: Careers
   verified: '2026-11-09'
 - name: Allstate
   kind: workday
@@ -104,45 +89,40 @@ companies:
   host: wexinc.wd5.myworkdayjobs.com
   site: WEXInc
   verified: '2026-11-09'
-- name: Mastercard
+- name: Nasdaq
   kind: workday
-  host: mastercard.wd1.myworkdayjobs.com
-  site: CorporateCareers
+  host: nasdaq.wd1.myworkdayjobs.com
+  site: Global_External_Site
   verified: '2026-11-09'
-- name: AIG
+- name: TransUnion
   kind: workday
-  host: aig.wd1.myworkdayjobs.com
-  site: aig
+  host: transunion.wd5.myworkdayjobs.com
+  site: TransUnion
   verified: '2026-11-09'
-- name: S&P Global
+- name: Workday Inc
   kind: workday
-  host: spgi.wd5.myworkdayjobs.com
-  site: SPGI_Careers
+  host: workday.wd5.myworkdayjobs.com
+  site: Workday
   verified: '2026-11-09'
-- name: M&T Bank
+- name: Proofpoint
   kind: workday
-  host: mtb.wd5.myworkdayjobs.com
-  site: MTB
-  verified: '2026-11-09'
-- name: State Street
-  kind: workday
-  host: statestreet.wd1.myworkdayjobs.com
-  site: Global
-  verified: '2026-11-09'
-- name: KeyBank
-  kind: workday
-  host: keybank.wd5.myworkdayjobs.com
-  site: External_Career_Site
+  host: proofpoint.wd5.myworkdayjobs.com
+  site: ProofpointCareers
   verified: '2026-11-09'
 - name: Marsh McLennan
   kind: workday
   host: mmc.wd1.myworkdayjobs.com
   site: MMC
   verified: '2026-11-09'
-- name: Nasdaq
+- name: Elevance Health
   kind: workday
-  host: nasdaq.wd1.myworkdayjobs.com
-  site: Global_External_Site
+  host: elevancehealth.wd1.myworkdayjobs.com
+  site: ANT
+  verified: '2026-11-09'
+- name: KeyBank
+  kind: workday
+  host: keybank.wd5.myworkdayjobs.com
+  site: External_Career_Site
   verified: '2026-11-09'
 - name: CrowdStrike
   kind: workday
@@ -154,59 +134,84 @@ companies:
   host: pnc.wd5.myworkdayjobs.com
   site: External
   verified: '2026-11-09'
-- name: PayPal
+- name: Booz Allen Hamilton
   kind: workday
-  host: paypal.wd1.myworkdayjobs.com
-  site: jobs
+  host: bah.wd1.myworkdayjobs.com
+  site: BAH_Jobs
   verified: '2026-11-09'
-- name: Blackstone
+- name: FIS
   kind: workday
-  host: blackstone.wd1.myworkdayjobs.com
-  site: Blackstone_Careers
+  host: fis.wd5.myworkdayjobs.com
+  site: SearchJobs
   verified: '2026-11-09'
-- name: UMB Bank
+- name: AIG
   kind: workday
-  host: umb.wd1.myworkdayjobs.com
-  site: UMBExternal
+  host: aig.wd1.myworkdayjobs.com
+  site: aig
   verified: '2026-11-09'
-- name: BlackRock
+- name: M&T Bank
   kind: workday
-  host: blackrock.wd1.myworkdayjobs.com
-  site: BlackRock_Professional
+  host: mtb.wd5.myworkdayjobs.com
+  site: MTB
   verified: '2026-11-09'
-- name: CVS Health
+- name: S&P Global
   kind: workday
-  host: cvshealth.wd1.myworkdayjobs.com
-  site: CVS_Health_Careers
-  verified: '2026-11-09'
-- name: T. Rowe Price
-  kind: workday
-  host: troweprice.wd5.myworkdayjobs.com
-  site: TRowePrice
-  verified: '2026-11-09'
-- name: FICO
-  kind: workday
-  host: fico.wd1.myworkdayjobs.com
-  site: External
+  host: spgi.wd5.myworkdayjobs.com
+  site: SPGI_Careers
   verified: '2026-11-09'
 - name: Fannie Mae
   kind: workday
   host: fanniemae.wd1.myworkdayjobs.com
   site: FannieMaeCareers
   verified: '2026-11-09'
-- name: Adobe
+- name: BlackRock
   kind: workday
-  host: adobe.wd5.myworkdayjobs.com
-  site: external_experienced
+  host: blackrock.wd1.myworkdayjobs.com
+  site: BlackRock_Professional
+  verified: '2026-11-09'
+- name: UMB Bank
+  kind: workday
+  host: umb.wd1.myworkdayjobs.com
+  site: UMBExternal
+  verified: '2026-11-09'
+- name: CVS Health
+  kind: workday
+  host: cvshealth.wd1.myworkdayjobs.com
+  site: CVS_Health_Careers
   verified: '2026-11-09'
 - name: Zoom
   kind: workday
   host: zoom.wd5.myworkdayjobs.com
   site: Zoom
   verified: '2026-11-09'
-- name: GEICO
+- name: T. Rowe Price
   kind: workday
-  host: geico.wd1.myworkdayjobs.com
+  host: troweprice.wd5.myworkdayjobs.com
+  site: TRowePrice
+  verified: '2026-11-09'
+- name: Regions Bank
+  kind: workday
+  host: regions.wd5.myworkdayjobs.com
+  site: Regions_Careers
+  verified: '2026-11-09'
+- name: Invesco
+  kind: workday
+  host: invesco.wd1.myworkdayjobs.com
+  site: IVZ
+  verified: '2026-11-09'
+- name: Assurant
+  kind: workday
+  host: assurant.wd1.myworkdayjobs.com
+  site: Assurant_Careers
+  verified: '2026-11-09'
+- name: Adobe
+  kind: workday
+  host: adobe.wd5.myworkdayjobs.com
+  site: external_experienced
+  verified: '2026-11-09'
+- name: Arctic Wolf
+  kind: workday
+  host: arcticwolf.wd1.myworkdayjobs.com
   site: External
   verified: '2026-11-09'
 - name: Vertex Pharmaceuticals
@@ -214,45 +219,40 @@ companies:
   host: vrtx.wd5.myworkdayjobs.com
   site: Vertex_Careers
   verified: 2026-07-18
-- name: Arctic Wolf
-  kind: workday
-  host: arcticwolf.wd1.myworkdayjobs.com
-  site: External
-  verified: '2026-11-09'
-- name: Regions Bank
-  kind: workday
-  host: regions.wd5.myworkdayjobs.com
-  site: Regions_Careers
-  verified: '2026-11-09'
 - name: Simpson Thacher
   kind: workday
   host: stblaw.wd1.myworkdayjobs.com
   site: careers
-  verified: '2026-11-09'
-- name: Assurant
-  kind: workday
-  host: assurant.wd1.myworkdayjobs.com
-  site: Assurant_Careers
-  verified: '2026-11-09'
-- name: Invesco
-  kind: workday
-  host: invesco.wd1.myworkdayjobs.com
-  site: IVZ
   verified: '2026-11-09'
 - name: NVIDIA
   kind: workday
   host: nvidia.wd5.myworkdayjobs.com
   site: NVIDIAExternalCareerSite
   verified: '2026-11-09'
-- name: Santander US
+- name: FICO
   kind: workday
-  host: santander.wd3.myworkdayjobs.com
-  site: SantanderCareers
+  host: fico.wd1.myworkdayjobs.com
+  site: External
+  verified: '2026-11-09'
+- name: GEICO
+  kind: workday
+  host: geico.wd1.myworkdayjobs.com
+  site: External
   verified: '2026-11-09'
 - name: PwC
   kind: workday
   host: pwc.wd3.myworkdayjobs.com
   site: US_Experienced_Careers
+  verified: '2026-11-09'
+- name: Santander US
+  kind: workday
+  host: santander.wd3.myworkdayjobs.com
+  site: SantanderCareers
+  verified: '2026-11-09'
+- name: Blackstone
+  kind: workday
+  host: blackstone.wd1.myworkdayjobs.com
+  site: Blackstone_Careers
   verified: '2026-11-09'
 - name: BMO
   kind: workday
@@ -262,963 +262,935 @@ companies:
 - name: Databricks
   kind: greenhouse
   token: databricks
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Stripe
   kind: greenhouse
   token: stripe
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Anthropic
   kind: greenhouse
   token: anthropic
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Cloudflare
   kind: greenhouse
   token: cloudflare
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: MongoDB
   kind: greenhouse
   token: mongodb
-  verified: '2026-12-07'
-- name: Relativity
-  kind: greenhouse
-  token: relativity
-  verified: '2026-12-07'
-- name: DoorDash
-  kind: greenhouse
-  token: doordashusa
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Datadog
   kind: greenhouse
   token: datadog
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Braze
   kind: greenhouse
   token: braze
-  verified: '2026-12-07'
-- name: Elastic
+  verified: '2026-12-15'
+- name: DoorDash
   kind: greenhouse
-  token: elastic
-  verified: '2026-12-07'
+  token: doordashusa
+  verified: '2026-12-15'
+- name: Relativity
+  kind: greenhouse
+  token: relativity
+  verified: '2026-12-15'
 - name: Zscaler
   kind: greenhouse
   token: zscaler
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Okta
   kind: greenhouse
   token: okta
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Waymo
   kind: greenhouse
   token: waymo
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Elastic
+  kind: greenhouse
+  token: elastic
+  verified: '2026-12-15'
 - name: CoreWeave
   kind: greenhouse
   token: coreweave
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Samsara
   kind: greenhouse
   token: samsara
-  verified: '2026-12-07'
-- name: Toast
-  kind: greenhouse
-  token: toast
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Brex
   kind: greenhouse
   token: brex
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Toast
+  kind: greenhouse
+  token: toast
+  verified: '2026-12-15'
 - name: Roblox
   kind: greenhouse
   token: roblox
-  verified: '2026-12-07'
-- name: Coinbase
-  kind: greenhouse
-  token: coinbase
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Adyen
   kind: greenhouse
   token: adyen
-  verified: '2026-12-07'
-- name: Affirm
+  verified: '2026-12-15'
+- name: Coinbase
   kind: greenhouse
-  token: affirm
-  verified: '2026-12-07'
+  token: coinbase
+  verified: '2026-12-15'
 - name: GitLab
   kind: greenhouse
   token: gitlab
-  verified: '2026-12-07'
-- name: iCapital
-  kind: greenhouse
-  token: icapitalnetwork
-  verified: '2026-12-07'
-- name: Natera
-  kind: greenhouse
-  token: natera
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Flexport
   kind: greenhouse
   token: flexport
-  verified: '2026-12-07'
-- name: SentinelOne
+  verified: '2026-12-15'
+- name: iCapital
   kind: greenhouse
-  token: sentinellabs
-  verified: '2026-12-07'
+  token: icapitalnetwork
+  verified: '2026-12-15'
+- name: Affirm
+  kind: greenhouse
+  token: affirm
+  verified: '2026-12-15'
 - name: Veeam
   kind: greenhouse
   token: veeamsoftware
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Natera
+  kind: greenhouse
+  token: natera
+  verified: '2026-12-15'
 - name: Point72
   kind: greenhouse
   token: point72
-  verified: '2026-12-07'
-- name: Airbnb
-  kind: greenhouse
-  token: airbnb
-  verified: '2026-12-07'
-- name: Fivetran
-  kind: greenhouse
-  token: fivetran
-  verified: '2026-12-07'
-- name: Sezzle
-  kind: greenhouse
-  token: sezzle
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Robinhood
   kind: greenhouse
   token: robinhood
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: SentinelOne
+  kind: greenhouse
+  token: sentinellabs
+  verified: '2026-12-15'
 - name: Reddit
   kind: greenhouse
   token: reddit
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Airbnb
+  kind: greenhouse
+  token: airbnb
+  verified: '2026-12-15'
+- name: Fivetran
+  kind: greenhouse
+  token: fivetran
+  verified: '2026-12-15'
 - name: Oscar Health
   kind: greenhouse
   token: oscar
-  verified: '2026-12-07'
-- name: AlphaSense
-  kind: greenhouse
-  token: alphasense
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Scale AI
   kind: greenhouse
   token: scaleai
-  verified: '2026-12-07'
-- name: Lyft
+  verified: '2026-12-15'
+- name: AlphaSense
   kind: greenhouse
-  token: lyft
-  verified: '2026-12-07'
-- name: Pinterest
+  token: alphasense
+  verified: '2026-12-15'
+- name: Sezzle
   kind: greenhouse
-  token: pinterest
-  verified: '2026-12-07'
-- name: Box
-  kind: greenhouse
-  token: boxinc
-  verified: '2026-12-07'
-- name: Optiver
-  kind: greenhouse
-  token: optiverus
-  verified: '2026-12-07'
-- name: IMC Trading
-  kind: greenhouse
-  token: imc
-  verified: '2026-12-07'
+  token: sezzle
+  verified: '2026-12-15'
 - name: Figma
   kind: greenhouse
   token: figma
-  verified: '2026-12-07'
-- name: Grafana Labs
+  verified: '2026-12-15'
+- name: Lyft
   kind: greenhouse
-  token: grafanalabs
-  verified: '2026-12-07'
-- name: Netskope
-  kind: greenhouse
-  token: netskope
-  verified: '2026-12-07'
+  token: lyft
+  verified: '2026-12-15'
 - name: Intercom
   kind: greenhouse
   token: intercom
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: IMC Trading
+  kind: greenhouse
+  token: imc
+  verified: '2026-12-15'
+- name: Pinterest
+  kind: greenhouse
+  token: pinterest
+  verified: '2026-12-15'
+- name: Optiver
+  kind: greenhouse
+  token: optiverus
+  verified: '2026-12-15'
+- name: Netskope
+  kind: greenhouse
+  token: netskope
+  verified: '2026-12-15'
+- name: Box
+  kind: greenhouse
+  token: boxinc
+  verified: '2026-12-15'
 - name: Klaviyo
   kind: greenhouse
   token: klaviyo
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Grafana Labs
+  kind: greenhouse
+  token: grafanalabs
+  verified: '2026-12-15'
 - name: Cato Networks
   kind: greenhouse
   token: catonetworks
-  verified: '2026-12-07'
-- name: Glean
-  kind: greenhouse
-  token: gleanwork
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Asana
   kind: greenhouse
   token: asana
-  verified: '2026-12-07'
-- name: Twilio
+  verified: '2026-12-15'
+- name: Glean
   kind: greenhouse
-  token: twilio
-  verified: '2026-12-07'
-- name: Chainguard
-  kind: greenhouse
-  token: chainguard
-  verified: '2026-12-07'
+  token: gleanwork
+  verified: '2026-12-15'
 - name: Instacart
   kind: greenhouse
   token: instacart
-  verified: '2026-12-07'
-- name: Ripple
+  verified: '2026-12-15'
+- name: Twilio
   kind: greenhouse
-  token: ripple
-  verified: '2026-12-07'
-- name: Oura
-  kind: greenhouse
-  token: oura
-  verified: '2026-12-07'
-- name: Payoneer
-  kind: greenhouse
-  token: payoneer
-  verified: '2026-12-07'
-- name: SambaNova
-  kind: greenhouse
-  token: sambanovasystems
-  verified: '2026-12-07'
-- name: Keeper Security
-  kind: greenhouse
-  token: keepersecurity
-  verified: '2026-12-07'
-- name: Justworks
-  kind: greenhouse
-  token: justworks
-  verified: '2026-12-07'
+  token: twilio
+  verified: '2026-12-15'
 - name: OneTrust
   kind: greenhouse
   token: onetrust
-  verified: '2026-12-07'
-- name: ZoomInfo
+  verified: '2026-12-15'
+- name: Oura
   kind: greenhouse
-  token: zoominfo
-  verified: '2026-12-07'
-- name: Tower Research
+  token: oura
+  verified: '2026-12-15'
+- name: Ripple
   kind: greenhouse
-  token: towerresearchcapital
-  verified: '2026-12-07'
+  token: ripple
+  verified: '2026-12-15'
+- name: SambaNova
+  kind: greenhouse
+  token: sambanovasystems
+  verified: '2026-12-15'
 - name: Tailscale
   kind: greenhouse
   token: tailscale
-  verified: '2026-12-07'
-- name: Together AI
+  verified: '2026-12-15'
+- name: Chainguard
   kind: greenhouse
-  token: togetherai
-  verified: '2026-12-07'
-- name: Smartsheet
+  token: chainguard
+  verified: '2026-12-15'
+- name: Justworks
   kind: greenhouse
-  token: smartsheet
-  verified: '2026-12-07'
+  token: justworks
+  verified: '2026-12-15'
+- name: Payoneer
+  kind: greenhouse
+  token: payoneer
+  verified: '2026-12-15'
+- name: Tower Research
+  kind: greenhouse
+  token: towerresearchcapital
+  verified: '2026-12-15'
 - name: Gusto
   kind: greenhouse
   token: gusto
-  verified: '2026-12-07'
-- name: Vercel
+  verified: '2026-12-15'
+- name: ZoomInfo
   kind: greenhouse
-  token: vercel
-  verified: '2026-12-07'
-- name: Sigma Computing
-  kind: greenhouse
-  token: sigmacomputing
-  verified: '2026-12-07'
+  token: zoominfo
+  verified: '2026-12-15'
 - name: Dropbox
   kind: greenhouse
   token: dropbox
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Together AI
+  kind: greenhouse
+  token: togetherai
+  verified: '2026-12-15'
+- name: Smartsheet
+  kind: greenhouse
+  token: smartsheet
+  verified: '2026-12-15'
+- name: Vercel
+  kind: greenhouse
+  token: vercel
+  verified: '2026-12-15'
 - name: Chime
   kind: greenhouse
   token: chime
-  verified: '2026-12-07'
-- name: Jump Trading
-  kind: greenhouse
-  token: jumptrading
-  verified: '2026-12-07'
-- name: Faire
-  kind: greenhouse
-  token: faire
-  verified: '2026-12-07'
-- name: Carta
-  kind: greenhouse
-  token: carta
-  verified: '2026-12-07'
-- name: Upstart
-  kind: greenhouse
-  token: upstart
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Ethos Life
   kind: greenhouse
   token: ethoslife
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Ping Identity
   kind: greenhouse
   token: pingidentity
-  verified: '2026-12-07'
-- name: Cresta
+  verified: '2026-12-15'
+- name: Sigma Computing
   kind: greenhouse
-  token: cresta
-  verified: '2026-12-07'
+  token: sigmacomputing
+  verified: '2026-12-15'
+- name: Faire
+  kind: greenhouse
+  token: faire
+  verified: '2026-12-15'
 - name: Tanium
   kind: greenhouse
   token: tanium
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Upstart
+  kind: greenhouse
+  token: upstart
+  verified: '2026-12-15'
 - name: Mercury
   kind: greenhouse
   token: mercury
-  verified: '2026-12-07'
-- name: Monzo
+  verified: '2026-12-15'
+- name: Jump Trading
   kind: greenhouse
-  token: monzo
-  verified: '2026-12-07'
+  token: jumptrading
+  verified: '2026-12-15'
+- name: Carta
+  kind: greenhouse
+  token: carta
+  verified: '2026-12-15'
+- name: Cresta
+  kind: greenhouse
+  token: cresta
+  verified: '2026-12-15'
 - name: Zocdoc
   kind: greenhouse
   token: zocdoc
-  verified: '2026-12-07'
-- name: Sweetgreen
-  kind: greenhouse
-  token: sweetgreen
-  verified: '2026-12-07'
-- name: KnowBe4
-  kind: greenhouse
-  token: knowbe4
-  verified: '2026-12-07'
-- name: Duolingo
-  kind: greenhouse
-  token: duolingo
-  verified: '2026-12-07'
-- name: Altruist
-  kind: greenhouse
-  token: altruist
-  verified: '2026-12-07'
-- name: BitGo
-  kind: greenhouse
-  token: bitgo
-  verified: '2026-12-07'
-- name: SoFi
-  kind: greenhouse
-  token: sofi
-  verified: '2026-12-07'
-- name: Neo4j
-  kind: greenhouse
-  token: neo4j
-  verified: '2026-12-07'
-- name: Recorded Future
-  kind: greenhouse
-  token: recordedfuture
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Commvault
   kind: greenhouse
   token: commvault
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: SoFi
+  kind: greenhouse
+  token: sofi
+  verified: '2026-12-15'
+- name: Keeper Security
+  kind: greenhouse
+  token: keepersecurity
+  verified: '2026-12-15'
+- name: Monzo
+  kind: greenhouse
+  token: monzo
+  verified: '2026-12-15'
+- name: Duolingo
+  kind: greenhouse
+  token: duolingo
+  verified: '2026-12-15'
+- name: Sweetgreen
+  kind: greenhouse
+  token: sweetgreen
+  verified: '2026-12-15'
 - name: Cohere Health
   kind: greenhouse
   token: coherehealth
-  verified: '2026-12-07'
-- name: Garner Health
-  kind: greenhouse
-  token: garnerhealth
-  verified: '2026-12-07'
-- name: Clover Health
-  kind: greenhouse
-  token: cloverhealth
-  verified: '2026-12-07'
-- name: Bloomreach
-  kind: greenhouse
-  token: bloomreach
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Galaxy Digital
   kind: greenhouse
   token: galaxydigitalservices
-  verified: '2026-12-07'
-- name: PagerDuty
+  verified: '2026-12-15'
+- name: Neo4j
   kind: greenhouse
-  token: pagerduty
-  verified: '2026-12-07'
+  token: neo4j
+  verified: '2026-12-15'
+- name: KnowBe4
+  kind: greenhouse
+  token: knowbe4
+  verified: '2026-12-15'
+- name: Recorded Future
+  kind: greenhouse
+  token: recordedfuture
+  verified: '2026-12-15'
+- name: Clover Health
+  kind: greenhouse
+  token: cloverhealth
+  verified: '2026-12-15'
+- name: Garner Health
+  kind: greenhouse
+  token: garnerhealth
+  verified: '2026-12-15'
 - name: Human Interest
   kind: greenhouse
   token: humaninterest
-  verified: '2026-12-07'
-- name: Huntress
+  verified: '2026-12-15'
+- name: Bloomreach
   kind: greenhouse
-  token: huntress
-  verified: '2026-12-07'
-- name: Riskified
+  token: bloomreach
+  verified: '2026-12-15'
+- name: PagerDuty
   kind: greenhouse
-  token: riskified
-  verified: '2026-12-07'
-- name: Contentful
+  token: pagerduty
+  verified: '2026-12-15'
+- name: Altruist
   kind: greenhouse
-  token: contentful
-  verified: '2026-12-07'
-- name: Flow Traders
-  kind: greenhouse
-  token: flowtraders
-  verified: '2026-12-07'
+  token: altruist
+  verified: '2026-12-15'
 - name: Peloton
   kind: greenhouse
   token: peloton
-  verified: '2026-12-07'
-- name: Bill.com
+  verified: '2026-12-15'
+- name: BitGo
   kind: greenhouse
-  token: billcom
-  verified: '2026-12-07'
-- name: Everlaw
+  token: bitgo
+  verified: '2026-12-15'
+- name: Riskified
   kind: greenhouse
-  token: everlaw
-  verified: '2026-12-07'
-- name: SingleStore
+  token: riskified
+  verified: '2026-12-15'
+- name: Huntress
   kind: greenhouse
-  token: singlestore
-  verified: '2026-12-07'
-- name: New Relic
+  token: huntress
+  verified: '2026-12-15'
+- name: Contentful
   kind: greenhouse
-  token: newrelic
-  verified: '2026-12-07'
-- name: BeyondTrust
-  kind: greenhouse
-  token: beyondtrust
-  verified: '2026-12-07'
+  token: contentful
+  verified: '2026-12-15'
 - name: Blockchain.com
   kind: greenhouse
   token: blockchain
-  verified: '2026-12-07'
-- name: Coalition
+  verified: '2026-12-15'
+- name: Bill.com
   kind: greenhouse
-  token: coalition
-  verified: '2026-12-07'
-- name: Endor Labs
+  token: billcom
+  verified: '2026-12-15'
+- name: Flow Traders
   kind: greenhouse
-  token: endorlabs
-  verified: '2026-12-07'
-- name: Fireblocks
+  token: flowtraders
+  verified: '2026-12-15'
+- name: New Relic
   kind: greenhouse
-  token: fireblocks
-  verified: '2026-12-07'
-- name: Vestwell
-  kind: greenhouse
-  token: vestwell
-  verified: '2026-12-07'
-- name: LaunchDarkly
-  kind: greenhouse
-  token: launchdarkly
-  verified: '2026-12-07'
-- name: Tines
-  kind: greenhouse
-  token: tines
-  verified: '2026-12-07'
+  token: newrelic
+  verified: '2026-12-15'
 - name: Mixpanel
   kind: greenhouse
   token: mixpanel
-  verified: '2026-12-07'
-- name: Checkr
+  verified: '2026-12-15'
+- name: Fireblocks
   kind: greenhouse
-  token: checkr
-  verified: '2026-12-07'
-- name: Starburst
-  kind: greenhouse
-  token: starburst
-  verified: '2026-12-07'
+  token: fireblocks
+  verified: '2026-12-15'
 - name: Torq
   kind: greenhouse
   token: torq
-  verified: '2026-12-07'
-- name: Behavox
-  kind: greenhouse
-  token: behavox
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Coursera
   kind: greenhouse
   token: coursera
-  verified: '2026-12-07'
-- name: Truveta
-  kind: greenhouse
-  token: truveta
-  verified: '2026-12-07'
-- name: Bitwarden
-  kind: greenhouse
-  token: bitwarden
-  verified: '2026-12-07'
-- name: Maven Clinic
-  kind: greenhouse
-  token: mavenclinic
-  verified: '2026-12-07'
-- name: Vonage
-  kind: greenhouse
-  token: vonage
-  verified: '2026-12-07'
-- name: Alloy
-  kind: greenhouse
-  token: alloy
-  verified: '2026-12-07'
-- name: Attentive
-  kind: greenhouse
-  token: attentive
-  verified: '2026-12-07'
-- name: Discord
-  kind: greenhouse
-  token: discord
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Bandwidth
   kind: greenhouse
   token: bandwidth
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: SingleStore
+  kind: greenhouse
+  token: singlestore
+  verified: '2026-12-15'
+- name: Vestwell
+  kind: greenhouse
+  token: vestwell
+  verified: '2026-12-15'
+- name: Everlaw
+  kind: greenhouse
+  token: everlaw
+  verified: '2026-12-15'
+- name: BeyondTrust
+  kind: greenhouse
+  token: beyondtrust
+  verified: '2026-12-15'
+- name: Tines
+  kind: greenhouse
+  token: tines
+  verified: '2026-12-15'
+- name: Endor Labs
+  kind: greenhouse
+  token: endorlabs
+  verified: '2026-12-15'
+- name: Coalition
+  kind: greenhouse
+  token: coalition
+  verified: '2026-12-15'
+- name: Attentive
+  kind: greenhouse
+  token: attentive
+  verified: '2026-12-15'
+- name: Checkr
+  kind: greenhouse
+  token: checkr
+  verified: '2026-12-15'
+- name: Maven Clinic
+  kind: greenhouse
+  token: mavenclinic
+  verified: '2026-12-15'
+- name: Truveta
+  kind: greenhouse
+  token: truveta
+  verified: '2026-12-15'
+- name: LaunchDarkly
+  kind: greenhouse
+  token: launchdarkly
+  verified: '2026-12-15'
 - name: Akuna Capital
   kind: greenhouse
   token: akunacapital
-  verified: '2026-12-07'
-- name: Omada Health
-  kind: greenhouse
-  token: omadahealth
-  verified: '2026-12-07'
-- name: Upgrade
-  kind: greenhouse
-  token: upgrade
-  verified: '2026-12-07'
-- name: Figure
-  kind: greenhouse
-  token: figure
-  verified: '2026-12-07'
-- name: Algolia
-  kind: greenhouse
-  token: algolia
-  verified: '2026-12-07'
-- name: N26
-  kind: greenhouse
-  token: n26
-  verified: '2026-12-07'
-- name: Flatiron Health
-  kind: greenhouse
-  token: flatironhealth
-  verified: '2026-12-07'
-- name: Sumo Logic
-  kind: greenhouse
-  token: sumologic
-  verified: '2026-12-07'
-- name: Freenome
-  kind: greenhouse
-  token: freenome
-  verified: '2026-12-07'
-- name: Island
-  kind: greenhouse
-  token: island
-  verified: '2026-12-07'
-- name: Ondo Finance
-  kind: greenhouse
-  token: ondofinance
-  verified: '2026-12-07'
-- name: Forter
-  kind: greenhouse
-  token: forter
-  verified: '2026-12-07'
-- name: Collibra
-  kind: greenhouse
-  token: collibra
-  verified: '2026-12-07'
-- name: ComplyAdvantage
-  kind: greenhouse
-  token: complyadvantage
-  verified: '2026-12-07'
-- name: Culture Amp
-  kind: greenhouse
-  token: cultureamp
-  verified: '2026-12-07'
-- name: CAIS
-  kind: greenhouse
-  token: cais
-  verified: '2026-12-07'
-- name: PathAI
-  kind: greenhouse
-  token: pathai
-  verified: '2026-12-07'
-- name: Pie Insurance
-  kind: greenhouse
-  token: pieinsurance
-  verified: '2026-12-07'
-- name: Squarespace
-  kind: greenhouse
-  token: squarespace
-  verified: '2026-12-07'
-- name: Censys
-  kind: greenhouse
-  token: censys
-  verified: '2026-12-07'
-- name: Betterment
-  kind: greenhouse
-  token: betterment
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Dataiku
   kind: greenhouse
   token: dataiku
-  verified: '2026-12-07'
-- name: Pendo
+  verified: '2026-12-15'
+- name: Starburst
   kind: greenhouse
-  token: pendo
-  verified: '2026-12-07'
-- name: Axonius
+  token: starburst
+  verified: '2026-12-15'
+- name: Vonage
   kind: greenhouse
-  token: axonius
-  verified: '2026-12-07'
-- name: Wise
+  token: vonage
+  verified: '2026-12-15'
+- name: Behavox
   kind: greenhouse
-  token: wise
-  verified: '2026-12-07'
-- name: HeyGen
+  token: behavox
+  verified: '2026-12-15'
+- name: Bitwarden
   kind: greenhouse
-  token: heygen
-  verified: '2026-12-07'
+  token: bitwarden
+  verified: '2026-12-15'
+- name: Alloy
+  kind: greenhouse
+  token: alloy
+  verified: '2026-12-15'
+- name: Figure
+  kind: greenhouse
+  token: figure
+  verified: '2026-12-15'
+- name: Discord
+  kind: greenhouse
+  token: discord
+  verified: '2026-12-15'
+- name: Omada Health
+  kind: greenhouse
+  token: omadahealth
+  verified: '2026-12-15'
+- name: Sumo Logic
+  kind: greenhouse
+  token: sumologic
+  verified: '2026-12-15'
+- name: Upgrade
+  kind: greenhouse
+  token: upgrade
+  verified: '2026-12-15'
+- name: Freenome
+  kind: greenhouse
+  token: freenome
+  verified: '2026-12-15'
 - name: Adaptive Biotechnologies
   kind: greenhouse
   token: adaptivebiotechnologies
-  verified: '2026-12-07'
-- name: StockX
+  verified: '2026-12-15'
+- name: Algolia
   kind: greenhouse
-  token: stockx
-  verified: '2026-12-07'
-- name: Customer.io
+  token: algolia
+  verified: '2026-12-15'
+- name: ComplyAdvantage
   kind: greenhouse
-  token: customerio
-  verified: '2026-12-07'
-- name: Komodo Health
+  token: complyadvantage
+  verified: '2026-12-15'
+- name: N26
   kind: greenhouse
-  token: komodohealth
-  verified: '2026-12-07'
-- name: Arize AI
+  token: n26
+  verified: '2026-12-15'
+- name: Squarespace
   kind: greenhouse
-  token: arizeai
-  verified: '2026-12-07'
-- name: Salesloft
+  token: squarespace
+  verified: '2026-12-15'
+- name: Ondo Finance
   kind: greenhouse
-  token: salesloft
-  verified: '2026-12-07'
-- name: Honeycomb
+  token: ondofinance
+  verified: '2026-12-15'
+- name: Collibra
   kind: greenhouse
-  token: honeycomb
-  verified: '2026-12-07'
-- name: Talkspace
+  token: collibra
+  verified: '2026-12-15'
+- name: Forter
   kind: greenhouse
-  token: talkspace
-  verified: '2026-12-07'
-- name: AssemblyAI
+  token: forter
+  verified: '2026-12-15'
+- name: Pie Insurance
   kind: greenhouse
-  token: assemblyai
-  verified: '2026-12-07'
-- name: Obsidian Security
+  token: pieinsurance
+  verified: '2026-12-15'
+- name: Island
   kind: greenhouse
-  token: obsidiansecurity
-  verified: '2026-12-07'
-- name: Typeface
+  token: island
+  verified: '2026-12-15'
+- name: HeyGen
   kind: greenhouse
-  token: typeface
-  verified: '2026-12-07'
-- name: Jumio
+  token: heygen
+  verified: '2026-12-15'
+- name: Censys
   kind: greenhouse
-  token: jumio
-  verified: '2026-12-07'
-- name: CircleCI
-  kind: greenhouse
-  token: circleci
-  verified: '2026-12-07'
+  token: censys
+  verified: '2026-12-15'
 - name: Dashlane
   kind: greenhouse
   token: dashlane
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: PathAI
+  kind: greenhouse
+  token: pathai
+  verified: '2026-12-15'
+- name: CAIS
+  kind: greenhouse
+  token: cais
+  verified: '2026-12-15'
+- name: Culture Amp
+  kind: greenhouse
+  token: cultureamp
+  verified: '2026-12-15'
+- name: Axonius
+  kind: greenhouse
+  token: axonius
+  verified: '2026-12-15'
+- name: Betterment
+  kind: greenhouse
+  token: betterment
+  verified: '2026-12-15'
+- name: Pendo
+  kind: greenhouse
+  token: pendo
+  verified: '2026-12-15'
+- name: Salesloft
+  kind: greenhouse
+  token: salesloft
+  verified: '2026-12-15'
+- name: Wise
+  kind: greenhouse
+  token: wise
+  verified: '2026-12-15'
+- name: AssemblyAI
+  kind: greenhouse
+  token: assemblyai
+  verified: '2026-12-15'
+- name: StockX
+  kind: greenhouse
+  token: stockx
+  verified: '2026-12-15'
+- name: CircleCI
+  kind: greenhouse
+  token: circleci
+  verified: '2026-12-15'
+- name: Honeycomb
+  kind: greenhouse
+  token: honeycomb
+  verified: '2026-12-15'
+- name: Obsidian Security
+  kind: greenhouse
+  token: obsidiansecurity
+  verified: '2026-12-15'
+- name: Komodo Health
+  kind: greenhouse
+  token: komodohealth
+  verified: '2026-12-15'
+- name: Customer.io
+  kind: greenhouse
+  token: customerio
+  verified: '2026-12-15'
 - name: Galileo
   kind: greenhouse
   token: galileo
-  verified: '2026-12-07'
-- name: Domino Data Lab
+  verified: '2026-12-15'
+- name: Talkspace
   kind: greenhouse
-  token: dominodatalab
-  verified: '2026-12-07'
-- name: Orca Security
+  token: talkspace
+  verified: '2026-12-15'
+- name: Typeface
   kind: greenhouse
-  token: orcasecurity
-  verified: '2026-12-07'
-- name: Prove
+  token: typeface
+  verified: '2026-12-15'
+- name: Flatiron Health
   kind: greenhouse
-  token: prove
-  verified: '2026-12-07'
-- name: Otter.ai
+  token: flatironhealth
+  verified: '2026-12-15'
+- name: Arize AI
   kind: greenhouse
-  token: otterai
-  verified: '2026-12-07'
-- name: project44
+  token: arizeai
+  verified: '2026-12-15'
+- name: Jumio
   kind: greenhouse
-  token: project44
-  verified: '2026-12-07'
-- name: BigID
-  kind: greenhouse
-  token: bigid
-  verified: '2026-12-07'
-- name: Lithic
-  kind: greenhouse
-  token: lithic
-  verified: '2026-12-07'
-- name: Yotpo
-  kind: greenhouse
-  token: yotpo
-  verified: '2026-12-07'
-- name: Bugcrowd
-  kind: greenhouse
-  token: bugcrowd
-  verified: '2026-12-07'
+  token: jumio
+  verified: '2026-12-15'
 - name: Incode
   kind: greenhouse
   token: incode
-  verified: '2026-12-07'
-- name: Contentstack
+  verified: '2026-12-15'
+- name: BigID
   kind: greenhouse
-  token: contentstack
-  verified: '2026-12-07'
+  token: bigid
+  verified: '2026-12-15'
+- name: Orca Security
+  kind: greenhouse
+  token: orcasecurity
+  verified: '2026-12-15'
+- name: Otter.ai
+  kind: greenhouse
+  token: otterai
+  verified: '2026-12-15'
+- name: Prove
+  kind: greenhouse
+  token: prove
+  verified: '2026-12-15'
 - name: Feedzai
   kind: greenhouse
   token: feedzai
-  verified: '2026-12-07'
-- name: Counterpart
+  verified: '2026-12-15'
+- name: Domino Data Lab
   kind: greenhouse
-  token: counterpart
-  verified: '2026-12-07'
+  token: dominodatalab
+  verified: '2026-12-15'
+- name: Contentstack
+  kind: greenhouse
+  token: contentstack
+  verified: '2026-12-15'
+- name: Bugcrowd
+  kind: greenhouse
+  token: bugcrowd
+  verified: '2026-12-15'
 - name: Descript
   kind: greenhouse
   token: descript
-  verified: '2026-12-07'
-- name: LogicGate
+  verified: '2026-12-15'
+- name: Lithic
   kind: greenhouse
-  token: logicgate
-  verified: '2026-12-07'
-- name: Consensys
+  token: lithic
+  verified: '2026-12-15'
+- name: Counterpart
   kind: greenhouse
-  token: consensys
-  verified: '2026-12-07'
+  token: counterpart
+  verified: '2026-12-15'
+- name: project44
+  kind: greenhouse
+  token: project44
+  verified: '2026-12-15'
 - name: PolyAI
   kind: greenhouse
   token: polyai
-  verified: '2026-12-07'
-- name: Observe.AI
-  kind: greenhouse
-  token: observeai
-  verified: '2026-12-07'
-- name: Sidecar Health
-  kind: greenhouse
-  token: sidecarhealth
-  verified: '2026-12-07'
-- name: Storyblok
-  kind: greenhouse
-  token: storyblok
-  verified: '2026-12-07'
-- name: Suki
-  kind: greenhouse
-  token: suki
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Airtable
   kind: greenhouse
   token: airtable
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Sidecar Health
+  kind: greenhouse
+  token: sidecarhealth
+  verified: '2026-12-15'
 - name: Stash
   kind: greenhouse
   token: stashinvest
-  verified: '2026-12-07'
-- name: Pagaya
-  kind: greenhouse
-  token: pagaya
-  verified: '2026-12-07'
-- name: Watershed
-  kind: greenhouse
-  token: watershed
-  verified: '2026-12-07'
-- name: Gemini
-  kind: greenhouse
-  token: gemini
-  verified: '2026-12-07'
-- name: Bishop Fox
-  kind: greenhouse
-  token: bishopfox
-  verified: '2026-12-07'
-- name: Public.com
-  kind: greenhouse
-  token: public
-  verified: '2026-12-07'
-- name: Cockroach Labs
-  kind: greenhouse
-  token: cockroachlabs
-  verified: '2026-12-07'
-- name: Nova Credit
-  kind: greenhouse
-  token: novacredit
-  verified: '2026-12-07'
-- name: Modern Health
-  kind: greenhouse
-  token: modernhealth
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Highnote
   kind: greenhouse
   token: highnote
-  verified: '2026-12-07'
-- name: Diligent
+  verified: '2026-12-15'
+- name: Consensys
   kind: greenhouse
-  token: diligent
-  verified: '2026-12-07'
-- name: Netlify
+  token: consensys
+  verified: '2026-12-15'
+- name: Pagaya
   kind: greenhouse
-  token: netlify
-  verified: '2026-12-07'
-- name: Cyware
+  token: pagaya
+  verified: '2026-12-15'
+- name: LogicGate
   kind: greenhouse
-  token: cyware
-  verified: '2026-12-07'
-- name: PlanetScale
+  token: logicgate
+  verified: '2026-12-15'
+- name: Observe.AI
   kind: greenhouse
-  token: planetscale
-  verified: '2026-12-07'
+  token: observeai
+  verified: '2026-12-15'
+- name: Watershed
+  kind: greenhouse
+  token: watershed
+  verified: '2026-12-15'
+- name: Yotpo
+  kind: greenhouse
+  token: yotpo
+  verified: '2026-12-15'
+- name: Bishop Fox
+  kind: greenhouse
+  token: bishopfox
+  verified: '2026-12-15'
+- name: Storyblok
+  kind: greenhouse
+  token: storyblok
+  verified: '2026-12-15'
+- name: Cockroach Labs
+  kind: greenhouse
+  token: cockroachlabs
+  verified: '2026-12-15'
 - name: Lattice
   kind: greenhouse
   token: lattice
-  verified: '2026-12-07'
-- name: Hyperproof
+  verified: '2026-12-15'
+- name: Public.com
   kind: greenhouse
-  token: hyperproof
-  verified: '2026-12-07'
+  token: public
+  verified: '2026-12-15'
+- name: Modern Health
+  kind: greenhouse
+  token: modernhealth
+  verified: '2026-12-15'
+- name: Suki
+  kind: greenhouse
+  token: suki
+  verified: '2026-12-15'
+- name: Diligent
+  kind: greenhouse
+  token: diligent
+  verified: '2026-12-15'
+- name: Cyware
+  kind: greenhouse
+  token: cyware
+  verified: '2026-12-15'
 - name: Sendbird
   kind: greenhouse
   token: sendbird
-  verified: '2026-12-07'
-- name: Guild
+  verified: '2026-12-15'
+- name: Gemini
   kind: greenhouse
-  token: guild
-  verified: '2026-12-07'
-- name: Stability AI
+  token: gemini
+  verified: '2026-12-15'
+- name: PlanetScale
   kind: greenhouse
-  token: stabilityai
-  verified: '2026-12-07'
-- name: AppOmni
+  token: planetscale
+  verified: '2026-12-15'
+- name: Hyperproof
   kind: greenhouse
-  token: appomni
-  verified: '2026-12-07'
-- name: Apiiro
-  kind: greenhouse
-  token: apiiro
-  verified: '2026-12-07'
+  token: hyperproof
+  verified: '2026-12-15'
 - name: Nayya
   kind: greenhouse
   token: nayya
-  verified: '2026-12-07'
-- name: SeekOut
+  verified: '2026-12-15'
+- name: Stability AI
   kind: greenhouse
-  token: seekout
-  verified: '2026-12-07'
-- name: Calendly
-  kind: greenhouse
-  token: calendly
-  verified: '2026-12-07'
-- name: Expel
-  kind: greenhouse
-  token: expel
-  verified: '2026-12-07'
+  token: stabilityai
+  verified: '2026-12-15'
 - name: Found
   kind: greenhouse
   token: found
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Nova Credit
+  kind: greenhouse
+  token: novacredit
+  verified: '2026-12-15'
+- name: Apiiro
+  kind: greenhouse
+  token: apiiro
+  verified: '2026-12-15'
+- name: Netlify
+  kind: greenhouse
+  token: netlify
+  verified: '2026-12-15'
+- name: AppOmni
+  kind: greenhouse
+  token: appomni
+  verified: '2026-12-15'
+- name: Guild
+  kind: greenhouse
+  token: guild
+  verified: '2026-12-15'
+- name: Expel
+  kind: greenhouse
+  token: expel
+  verified: '2026-12-15'
 - name: Imbue
   kind: greenhouse
   token: imbue
-  verified: '2026-12-07'
-- name: Ethos
+  verified: '2026-12-15'
+- name: SeekOut
   kind: greenhouse
-  token: ethos
-  verified: '2026-12-07'
-- name: Grayscale
+  token: seekout
+  verified: '2026-12-15'
+- name: Legit Security
   kind: greenhouse
-  token: grayscale
-  verified: '2026-12-07'
+  token: legitsecurity
+  verified: '2026-12-15'
 - name: Remote
   kind: greenhouse
   token: remote
-  verified: '2026-12-07'
-- name: Vim
+  verified: '2026-12-15'
+- name: Grayscale
   kind: greenhouse
-  token: vim
-  verified: '2026-12-07'
+  token: grayscale
+  verified: '2026-12-15'
+- name: Calendly
+  kind: greenhouse
+  token: calendly
+  verified: '2026-12-15'
+- name: Resilience
+  kind: greenhouse
+  token: resilience
+  verified: '2026-12-15'
+- name: Ethos
+  kind: greenhouse
+  token: ethos
+  verified: '2026-12-15'
 - name: Calm
   kind: greenhouse
   token: calm
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Zest AI
   kind: greenhouse
   token: zestai
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Ramp
   kind: greenhouse
   token: ramp
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Vim
+  kind: greenhouse
+  token: vim
+  verified: '2026-12-15'
 - name: At-Bay
   kind: greenhouse
   token: atbay
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Socket
   kind: greenhouse
   token: socket
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: xAI
   kind: greenhouse
   token: xai
   verified: '2026-11-30'
-- name: Abnormal Security
-  kind: greenhouse
-  token: abnormalsecurity
-  verified: '2026-11-30'
-- name: Cribl
-  kind: greenhouse
-  token: cribl
-  verified: '2026-11-30'
-- name: Udemy
-  kind: greenhouse
-  token: udemy
-  verified: '2026-11-30'
-- name: Resilience
-  kind: greenhouse
-  token: resilience
-  verified: '2026-11-30'
-- name: ClickHouse
-  kind: greenhouse
-  token: clickhouse
-  verified: '2026-08-31'
 - name: RunZero
   kind: greenhouse
   token: runzero
   verified: '2026-10-05'
-- name: Fireworks AI
+- name: Abnormal Security
   kind: greenhouse
-  token: fireworksai
-  verified: '2026-07-27'
+  token: abnormalsecurity
+  verified: '2026-11-30'
 - name: Melio
   kind: greenhouse
   token: melio
   verified: '2026-10-26'
-- name: Handshake
+- name: ClickHouse
   kind: greenhouse
-  token: handshake
-  verified: '2026-10-19'
-- name: Forge Global
-  kind: greenhouse
-  token: forgeglobal
-  verified: '2026-09-21'
-- name: Cerebral
-  kind: greenhouse
-  token: cerebral
-  verified: '2026-08-10'
-- name: Iterable
-  kind: greenhouse
-  token: iterable
-  verified: '2026-09-28'
-- name: Parloa
-  kind: greenhouse
-  token: parloa
-  verified: '2026-11-02'
+  token: clickhouse
+  verified: '2026-08-31'
 - name: Cybereason
   kind: greenhouse
   token: cybereason
@@ -1227,6 +1199,46 @@ companies:
   kind: greenhouse
   token: webflow
   verified: '2026-10-12'
+- name: Udemy
+  kind: greenhouse
+  token: udemy
+  verified: '2026-11-30'
+- name: Cerebral
+  kind: greenhouse
+  token: cerebral
+  verified: '2026-08-10'
+- name: Parloa
+  kind: greenhouse
+  token: parloa
+  verified: '2026-11-02'
+- name: Fireworks AI
+  kind: greenhouse
+  token: fireworksai
+  verified: '2026-07-27'
+- name: Cribl
+  kind: greenhouse
+  token: cribl
+  verified: '2026-11-30'
+- name: Hightouch
+  kind: greenhouse
+  token: hightouch
+  verified: '2026-09-28'
+- name: Forge Global
+  kind: greenhouse
+  token: forgeglobal
+  verified: '2026-09-21'
+- name: Handshake
+  kind: greenhouse
+  token: handshake
+  verified: '2026-10-19'
+- name: Remote.com
+  kind: greenhouse
+  token: remotecom
+  verified: '2026-09-28'
+- name: Iterable
+  kind: greenhouse
+  token: iterable
+  verified: '2026-09-28'
 - name: Postman
   kind: greenhouse
   token: postman
@@ -1235,61 +1247,53 @@ companies:
   kind: greenhouse
   token: marqeta
   verified: '2026-08-31'
-- name: Hightouch
+- name: Amplitude
   kind: greenhouse
-  token: hightouch
+  token: amplitude
   verified: '2026-09-28'
 - name: Figment
   kind: greenhouse
   token: figment
   verified: '2026-08-24'
-- name: Remote.com
-  kind: greenhouse
-  token: remotecom
-  verified: '2026-09-28'
 - name: Curative
   kind: greenhouse
   token: curative
   verified: '2026-08-17'
-- name: Amplitude
-  kind: greenhouse
-  token: amplitude
-  verified: '2026-09-28'
 - name: Lyra Health
   kind: lever
   token: lyrahealth
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Palantir
   kind: lever
   token: palantir
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Zoox
   kind: lever
   token: zoox
-  verified: '2026-12-07'
-- name: Spotify
-  kind: lever
-  token: spotify
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Dun & Bradstreet
   kind: lever
   token: dnb
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: CFGI
   kind: lever
   token: cfgi
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Sysdig
   kind: lever
   token: sysdig
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Wealthfront
   kind: lever
   token: wealthfront
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Greenlight
   kind: lever
   token: greenlight
+  verified: '2026-12-15'
+- name: Spotify
+  kind: lever
+  token: spotify
   verified: '2026-12-07'
 - name: Shield AI
   kind: lever
@@ -1302,291 +1306,287 @@ companies:
 - name: OpenAI
   kind: ashby
   token: openai
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Harvey
   kind: ashby
   token: harvey
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Legora
   kind: ashby
   token: legora
-  verified: '2026-12-07'
-- name: Sierra
-  kind: ashby
-  token: sierra
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Sierra AI
   kind: ashby
   token: Sierra
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Sierra
+  kind: ashby
+  token: sierra
+  verified: '2026-12-15'
 - name: Ramp
   kind: ashby
   token: ramp
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Notion
   kind: ashby
   token: notion
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Cognition
   kind: ashby
   token: cognition
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: 1X
   kind: ashby
   token: 1x
-  verified: '2026-12-07'
-- name: Baseten
-  kind: ashby
-  token: baseten
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Cohere
   kind: ashby
   token: cohere
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Cerebras
   kind: ashby
   token: cerebras
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Lambda
   kind: ashby
   token: lambda
-  verified: '2026-12-07'
-- name: Rogo
+  verified: '2026-12-15'
+- name: Baseten
   kind: ashby
-  token: rogo
-  verified: '2026-12-07'
+  token: baseten
+  verified: '2026-12-15'
 - name: Fireworks
   kind: ashby
   token: fireworks
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Rogo
+  kind: ashby
+  token: rogo
+  verified: '2026-12-15'
 - name: Mercor
   kind: ashby
   token: mercor
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Decagon
   kind: ashby
   token: decagon
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Lovable
   kind: ashby
   token: lovable
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Commure
   kind: ashby
   token: commure
-  verified: '2026-12-07'
-- name: Ashby
-  kind: ashby
-  token: ashby
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Modal
   kind: ashby
   token: modal
-  verified: '2026-12-07'
-- name: Suno
+  verified: '2026-12-15'
+- name: Ashby
   kind: ashby
-  token: suno
-  verified: '2026-12-07'
-- name: Vanta
-  kind: ashby
-  token: vanta
-  verified: '2026-12-07'
+  token: ashby
+  verified: '2026-12-15'
 - name: Writer
   kind: ashby
   token: writer
-  verified: '2026-12-07'
-- name: Physical Intelligence
+  verified: '2026-12-15'
+- name: Vanta
   kind: ashby
-  token: physicalintelligence
-  verified: '2026-12-07'
+  token: vanta
+  verified: '2026-12-15'
+- name: Suno
+  kind: ashby
+  token: suno
+  verified: '2026-12-15'
 - name: Watershed
   kind: ashby
   token: watershed
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Physical Intelligence
+  kind: ashby
+  token: physicalintelligence
+  verified: '2026-12-15'
 - name: Reflection AI
   kind: ashby
   token: reflectionai
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Metaview
   kind: ashby
   token: metaview
-  verified: '2026-12-07'
-- name: Sardine
-  kind: ashby
-  token: sardine
-  verified: '2026-12-07'
-- name: Replit
-  kind: ashby
-  token: replit
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Prompt
   kind: ashby
   token: prompt
-  verified: '2026-12-07'
-- name: Abridge
+  verified: '2026-12-15'
+- name: Replit
   kind: ashby
-  token: abridge
-  verified: '2026-12-07'
+  token: replit
+  verified: '2026-12-15'
 - name: Dust
   kind: ashby
   token: dust
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Sardine
+  kind: ashby
+  token: sardine
+  verified: '2026-12-15'
+- name: Abridge
+  kind: ashby
+  token: abridge
+  verified: '2026-12-15'
 - name: Linear
   kind: ashby
   token: linear
-  verified: '2026-12-07'
-- name: Crux
-  kind: ashby
-  token: crux
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Norm
   kind: ashby
   token: norm
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Crux
+  kind: ashby
+  token: crux
+  verified: '2026-12-15'
 - name: Pylon
   kind: ashby
   token: pylon
-  verified: '2026-12-07'
-- name: Rad AI
-  kind: ashby
-  token: radai
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: WorkOS
   kind: ashby
   token: workos
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Anyscale
   kind: ashby
   token: anyscale
-  verified: '2026-12-07'
-- name: Middesk
+  verified: '2026-12-15'
+- name: Rad AI
   kind: ashby
-  token: middesk
-  verified: '2026-12-07'
-- name: RunPod
-  kind: ashby
-  token: runpod
-  verified: '2026-12-07'
+  token: radai
+  verified: '2026-12-15'
 - name: Warp
   kind: ashby
   token: warp
-  verified: '2026-12-07'
-- name: Pika
+  verified: '2026-12-15'
+- name: RunPod
   kind: ashby
-  token: pika
-  verified: '2026-12-07'
+  token: runpod
+  verified: '2026-12-15'
 - name: Ambience Healthcare
   kind: ashby
   token: ambiencehealthcare
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Middesk
+  kind: ashby
+  token: middesk
+  verified: '2026-12-15'
 - name: Krea
   kind: ashby
   token: krea
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: Unify
   kind: ashby
   token: unify
-  verified: '2026-12-07'
-- name: Gumloop
+  verified: '2026-12-15'
+- name: Pika
   kind: ashby
-  token: gumloop
-  verified: '2026-12-07'
+  token: pika
+  verified: '2026-12-15'
 - name: Luma AI
   kind: ashby
   token: lumaai
-  verified: '2026-12-07'
-- name: Credo.AI
+  verified: '2026-12-15'
+- name: Gumloop
   kind: ashby
-  token: credo.ai
-  verified: '2026-12-07'
-- name: Persona
-  kind: ashby
-  token: persona
-  verified: '2026-12-07'
+  token: gumloop
+  verified: '2026-12-15'
 - name: Magic
   kind: ashby
   token: magic
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Persona
+  kind: ashby
+  token: persona
+  verified: '2026-12-15'
 - name: Photoroom
   kind: ashby
   token: photoroom
-  verified: '2026-12-07'
-- name: Turbopuffer
-  kind: ashby
-  token: turbopuffer
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: World Labs
   kind: ashby
   token: worldlabs
-  verified: '2026-12-07'
+  verified: '2026-12-15'
+- name: Turbopuffer
+  kind: ashby
+  token: turbopuffer
+  verified: '2026-12-15'
+- name: Credo.AI
+  kind: ashby
+  token: credo.ai
+  verified: '2026-12-15'
+- name: Mintlify
+  kind: ashby
+  token: mintlify
+  verified: '2026-12-15'
+- name: Casca
+  kind: ashby
+  token: casca
+  verified: '2026-12-15'
+- name: LlamaIndex
+  kind: ashby
+  token: llamaindex
+  verified: '2026-12-15'
+- name: Speakeasy
+  kind: ashby
+  token: speakeasy
+  verified: '2026-12-15'
+- name: Trigger.dev
+  kind: ashby
+  token: triggerdev
+  verified: '2026-12-15'
+- name: Plain
+  kind: ashby
+  token: plain
+  verified: '2026-12-15'
+- name: Poolside
+  kind: ashby
+  token: poolside
+  verified: '2026-12-15'
+- name: Hyperbound
+  kind: ashby
+  token: hyperbound
+  verified: '2026-12-15'
+- name: Runway
+  kind: ashby
+  token: runway
+  verified: '2026-12-15'
+- name: Inngest
+  kind: ashby
+  token: inngest
+  verified: '2026-12-15'
+- name: Ideogram
+  kind: ashby
+  token: ideogram
+  verified: '2026-12-15'
+- name: Knock
+  kind: ashby
+  token: knock
+  verified: '2026-12-15'
+- name: Clerk
+  kind: ashby
+  token: clerk
+  verified: '2026-12-15'
+- name: Ocrolus
+  kind: ashby
+  token: ocrolus
+  verified: '2026-12-15'
+- name: Relevance AI
+  kind: ashby
+  token: relevanceai
+  verified: '2026-12-15'
 - name: Sweep
   kind: ashby
   token: sweep
   verified: '2026-12-07'
-- name: Ocrolus
-  kind: ashby
-  token: ocrolus
-  verified: '2026-12-07'
-- name: Casca
-  kind: ashby
-  token: casca
-  verified: '2026-12-07'
-- name: Hyperbound
-  kind: ashby
-  token: hyperbound
-  verified: '2026-12-07'
-- name: LlamaIndex
-  kind: ashby
-  token: llamaindex
-  verified: '2026-12-07'
-- name: Speakeasy
-  kind: ashby
-  token: speakeasy
-  verified: '2026-12-07'
-- name: Trigger.dev
-  kind: ashby
-  token: triggerdev
-  verified: '2026-12-07'
-- name: Plain
-  kind: ashby
-  token: plain
-  verified: '2026-12-07'
-- name: Poolside
-  kind: ashby
-  token: poolside
-  verified: '2026-12-07'
-- name: Mintlify
-  kind: ashby
-  token: mintlify
-  verified: '2026-12-07'
-- name: Runway
-  kind: ashby
-  token: runway
-  verified: '2026-12-07'
-- name: Inngest
-  kind: ashby
-  token: inngest
-  verified: '2026-12-07'
-- name: Knock
-  kind: ashby
-  token: knock
-  verified: '2026-12-07'
-- name: Clerk
-  kind: ashby
-  token: clerk
-  verified: '2026-12-07'
-- name: Ideogram
-  kind: ashby
-  token: ideogram
-  verified: '2026-12-07'
-- name: Relevance AI
-  kind: ashby
-  token: relevanceai
-  verified: '2026-12-07'
-- name: Cursor
-  kind: ashby
-  token: cursor
-  verified: '2026-11-30'
 - name: Fireworks AI
   kind: ashby
   token: fireworksai
@@ -1595,22 +1595,26 @@ companies:
   kind: ashby
   token: zed
   verified: '2026-11-30'
-- name: OpenEvidence
+- name: Cursor
   kind: ashby
-  token: openevidence
-  verified: '2026-11-23'
+  token: cursor
+  verified: '2026-11-30'
 - name: Tempo
   kind: ashby
   token: tempo
   verified: '2026-10-26'
+- name: OpenEvidence
+  kind: ashby
+  token: openevidence
+  verified: '2026-11-23'
 - name: Experian
   kind: smartrecruiters
   token: Experian
-  verified: '2026-12-07'
+  verified: '2026-12-15'
 - name: ServiceNow
   kind: smartrecruiters
   token: ServiceNow
-  verified: '2026-11-30'
+  verified: '2026-12-15'
 - name: Visa
   kind: smartrecruiters
   token: Visa
